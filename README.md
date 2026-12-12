@@ -1,0 +1,99 @@
+<p align="center">
+  <a href="https://taza.ae/research/"><img src="img/header.png" alt="Dubai's open property data: which official registers are published, where they are, what the columns mean and what to watch for. A field guide by Taza." width="100%"></a>
+</p>
+
+# Dubai's open property data: a field guide
+
+Dubai publishes its property registers as open data: every registered sale, mortgage and gift, every tenancy contract
+registered through Ejari, the service charges approved for jointly owned buildings, and the lists of projects, buildings
+and units. This guide says where those files are, what a row in each one is, what the main columns mean and what to
+watch for before counting anything.
+
+It is written by [Taza](https://taza.ae/), a free map of Dubai homes that counts from these registers. It is built from
+the publisher's own documentation and from the method of our published study. It holds **no data**: for the records, go
+to the publisher.
+
+**Contents:** [Where the data is](#where-the-data-is) · [The registers](#the-registers) · [The licence in plain words](#the-licence-in-plain-words) · [Twelve things to watch for](#twelve-things-to-watch-for) · [Columns](COLUMNS.md)
+
+Checked against the publisher's pages on **12 December 2026**. Portals change; if something here is out of date, please
+[tell us](#corrections).
+
+## Where the data is
+
+- **[Dubai Data portal](https://data.dubai/)**, by Digital Dubai. The full history of each register as files. A dataset
+  page offers CSV, XLSX and JSON, a data table and API access. Dataset pages can be read without signing in; we have only
+  downloaded files while signed in.
+- **[Dubai Land Department, Real Estate Data](https://dubailand.gov.ae/en/open-data/real-estate-data/)**. A search form
+  with a CSV download, by date range, for transactions, rents, projects, valuations, land, buildings, units, brokers and
+  developers. Each search asks for a captcha. The page says that for earlier years you should go to the Dubai Data portal.
+
+## The registers
+
+The Dubai Land Department (DLD) is the issuing entity of all of these. Each dataset's page shows when it was last
+updated; when we checked, the transactions, rent contracts and buildings had been refreshed the day before, and the
+service charges and the index less often.
+
+| Register | Dataset on the portal | A row is |
+|---|---|---|
+| Sales, mortgages, gifts | [Real Estate Transactions](https://data.dubai/en/l/470061) (`transactions`) | One registered transaction |
+| Tenancy contracts (Ejari) | [Rent Contracts](https://data.dubai/en/l/468586) (`rent_contracts`) | One property of one registered contract |
+| Service charges | [Owners Association Service Charges](https://data.dubai/en/l/466633) (`oa_service_charges`) | One cost category of one owners' association, for one usage and one budget year, per sq ft |
+| Buildings | [Building and Property Project Records](https://data.dubai/en/l/459613) (`buildings`) | One building or property record |
+| Official price index | [Residential Properties Sale Index](https://data.dubai/en/l/468732) (`residential_sale_index`) | One month; index for all homes, flats and villas; base year 2012 |
+
+The portal's data catalogue lists further DLD datasets, among them `projects` (developer projects with status, percent
+completed and completion date), `units`, `land_registry`, `valuation`, `lkp_areas` (community codes) and the registers of
+developers, brokers and offices. Search the portal by name.
+
+For scale, the [method page of taza.ae](https://taza.ae/research/) shows how many transactions, rent contracts and
+buildings these files hold today: millions of rows, so plan for files of that size.
+
+## The licence in plain words
+
+The datasets carry the **Open Data Licence** of the portal; the PDF is linked from every dataset page ("Download
+License"). Our reading of it, with the clause numbers, so you can check each point. This is not legal advice.
+
+- **Free use, commercial included** (2.1): a worldwide, royalty-free, non-exclusive licence.
+- **Credit the source** (3.2.1): name the originator and link to the original where reasonably practicable.
+- **Do not suggest endorsement** (3.2.2): a study, map or app made from the data must not be presented as the work of the publisher or of the Dubai Government.
+- **Personal and private-entity data are outside the licence** (2.2.4, 2.3.2): names of people and details that identify private companies need their own permission. Several DLD datasets (brokers, offices, developers, management companies) contain such fields.
+- **Do not misrepresent the data** (2.3.1).
+- **Do not sell the original files** (3.6.1). A work made from them may be sold or given away (3.5.1).
+- **Adapted material and work products are treated differently** (3.3.1): a translated or rearranged copy of the data is to be shared under the same licence; a stand-alone work such as a study or a map is not.
+- **No warranty** (4.1): the data is provided as it is.
+
+## Twelve things to watch for
+
+Each point names where it comes from: the portal's data catalogue (the publisher's description of every column), or the
+[method of our yields study](https://github.com/taza-ae/dubai-net-rental-yields/blob/main/METHOD.md), where the rule is
+written out.
+
+1. **Not every transaction is a sale.** `trans_group_en` is Sales, Mortgages or Gifts. Mortgages and gifts carry an amount too, and it is not a price. *(catalogue)*
+2. **Areas are in square metres, service charges are per square foot.** `procedure_area` in transactions is in sq m; `service_cost` in the service-charge register is per sq ft. 1 sq m = 10.7639 sq ft. *(catalogue)*
+3. **`rent_value` in transactions is not a rent.** The catalogue describes it as the value in lease-to-own procedures. Rents are in the rent contracts. *(catalogue)*
+4. **Trust the column name, not its description.** In the catalogue some `_ar` and `_en` descriptions are swapped (for example `trans_group_en` is described as "in arabic"). The names are right. *(catalogue)*
+5. **`area_name_en` is the community as named by Dubai Municipality**, which is often not the name the market uses. *(catalogue)*
+6. **`building_name_en` is the name given by the developer** and, in the catalogue's words, not necessarily the common name. *(catalogue)*
+7. **Rent contracts have no building-name column.** They carry the project number and name, the community and the nearest landmarks. Tying a contract to a building is the hard part of any rent figure. *(catalogue; method, section 3)*
+8. **One contract can cover several properties.** `no_of_prop` is the number of properties in the contract and `line_number` the row's place among them. `contract_amount` is for the contract's own term; `annual_amount` is the yearly figure. *(catalogue)*
+9. **"Off-plan" is a registration type, not the state of the building today.** A developer's last sales after handover can still carry it. *(catalogue; method, section 3)*
+10. **A service charge is many rows.** Sum the Residential lines of the latest budget year and subtract the line "Income"; unit air-conditioning lines are billed by use and are better kept apart; parking, meter installation and storage units are lump sums, not per sq ft. *(method, section 3)*
+11. **The service-charge register shares no key with the sales register.** An entry is tied to a building by its name and community. The register covers jointly owned buildings; villas and townhouses are not in it. *(method, sections 3 and 4)*
+12. **The latest weeks are always thin.** Deals reach the register with a delay. A sale is dated by `instance_date`, a contract by `contract_start_date`. *(method, section 2)*
+
+How Taza counts from these files, with every threshold, is on [How we count](https://taza.ae/research/).
+
+## What this guide is not
+
+- Not a copy of the data, and not a way to get it faster. The files are the publisher's.
+- Not the publisher's documentation. The Dubai Land Department and Digital Dubai have not reviewed or endorsed it.
+- Not advice. It is information about public records, not investment, legal or tax advice.
+
+## Corrections
+
+If a link has moved, a column has changed or a point here is wrong, [open an issue](https://github.com/taza-ae/dubai-open-property-data/issues) or write to info@taza.ae.
+
+## Licence of this guide
+
+The text is by Taza, free to reuse with credit under CC BY 4.0. Column names and their meanings come from the portal's
+data catalogue and stay under the publisher's Open Data Licence. See [`LICENSE.md`](LICENSE.md).
