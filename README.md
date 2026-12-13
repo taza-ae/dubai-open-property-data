@@ -13,7 +13,7 @@ It is written by [Taza](https://taza.ae/), a free map of Dubai homes that counts
 the publisher's own documentation and from the method of our published study. It holds **no data**: for the records, go
 to the publisher.
 
-**Contents:** [Where the data is](#where-the-data-is) · [The registers](#the-registers) · [The licence in plain words](#the-licence-in-plain-words) · [Twelve things to watch for](#twelve-things-to-watch-for) · [Columns](COLUMNS.md)
+**Contents:** [Where the data is](#where-the-data-is) · [The registers](#the-registers) · [The licence in plain words](#the-licence-in-plain-words) · [Twelve things to watch for](#twelve-things-to-watch-for) · [Columns](COLUMNS.md) · [How to licence what you publish](LICENSING-DLD-DATA.md)
 
 Checked against the publisher's pages on **12 December 2026**. Portals change; if something here is out of date, please
 [tell us](#corrections).
@@ -61,6 +61,10 @@ License"). Our reading of it, with the clause numbers, so you can check each poi
 - **Do not sell the original files** (3.6.1). A work made from them may be sold or given away (3.5.1).
 - **Adapted material and work products are treated differently** (3.3.1): a translated or rearranged copy of the data is to be shared under the same licence; a stand-alone work such as a study or a map is not.
 - **No warranty** (4.1): the data is provided as it is.
+
+Publishing a file made from these registers on GitHub, Hugging Face or Kaggle? [How to licence DLD-derived data](LICENSING-DLD-DATA.md)
+explains which licence a copy, an adapted copy and your own work each carry, with a [LICENSE template](templates/LICENSE-dubai-open-data.md)
+you can copy.
 
 ## Twelve things to watch for
 
