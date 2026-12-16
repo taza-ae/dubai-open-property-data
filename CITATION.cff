@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), dubai-open-property-data, CC BY 4.0. If you use this guide, please cite it as below and link to https://taza.ae."
+type: dataset
+title: "Dubai's open property data: a field guide"
+abstract: >-
+  Which property registers of Dubai are published as open data, where the official files are, what a row and the main
+  columns of each one mean, what the portal's Open Data Licence allows, how to licence work derived from the files, and
+  twelve things to watch for before counting. Text only; no rows of any register.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-17"
+url: "https://taza.ae/"
+repository-code: "https://github.com/taza-ae/dubai-open-property-data"
+license: CC-BY-4.0
+keywords:
+  - Dubai
+  - UAE
+  - real estate
+  - open data
+  - Dubai Land Department
+  - Ejari
+  - service charge
+  - data documentation

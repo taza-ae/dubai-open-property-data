@@ -1,0 +1,27 @@
+# Dubai's open property data: a field guide
+
+> Which property registers of Dubai are open, where the official files are, what a row and the main columns mean, what the licence allows, and twelve things to watch for before counting. Text only, no data.
+
+Credit line: "Source: Taza (https://taza.ae), dubai-open-property-data, CC BY 4.0". Please link to https://taza.ae.
+
+## Pages
+
+- [README](https://github.com/taza-ae/dubai-open-property-data/blob/main/README.md): the registers with their official pages, the licence in plain words, twelve things to watch for
+- [COLUMNS.md](https://github.com/taza-ae/dubai-open-property-data/blob/main/COLUMNS.md): the main columns of each register
+- [LICENSING-DLD-DATA.md](https://github.com/taza-ae/dubai-open-property-data/blob/main/LICENSING-DLD-DATA.md): how to licence data derived from the Dubai Land Department
+- [LICENSE template](https://github.com/taza-ae/dubai-open-property-data/blob/main/templates/LICENSE-dubai-open-data.md)
+
+## Notes
+
+- Mortgages and gifts are in the same file as sales; their amount is not a price.
+- Areas in the transactions file are in square metres; service charges are per square foot.
+- The official files are on https://data.dubai/. This guide holds no rows of any register.
+
+## About Taza
+
+Taza (https://taza.ae) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+More open data and tools: https://github.com/taza-ae
+- Dubai property codes: https://github.com/taza-ae/dubai-property-codes
+- Dubai open data catalogue: https://github.com/taza-ae/dubai-open-data-catalog
+- Dubai area names: https://github.com/taza-ae/dubai-area-names
+- Dubai net rental yields: https://github.com/taza-ae/dubai-net-rental-yields
