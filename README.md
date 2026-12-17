@@ -4,6 +4,8 @@
 
 # Dubai's open property data: a field guide
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319141.svg)](https://doi.org/10.5281/zenodo.25319141)
+
 Dubai publishes its property registers as open data: every registered sale, mortgage and gift, every tenancy contract
 registered through Ejari, the service charges approved for jointly owned buildings, and the lists of projects, buildings
 and units. This guide says where those files are, what a row in each one is, what the main columns mean and what to
@@ -17,6 +19,8 @@ It holds **no data**: for the records, go to the publisher.
 
 Checked against the publisher's pages on **12 December 2026**. Portals change; if something here is out of date, please
 [tell us](#corrections).
+
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25319141)
 
 ## Where the data is
 
@@ -143,6 +147,7 @@ As BibTeX:
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/dubai-open-property-data}},
+  doi          = {10.5281/zenodo.25319141},
   note         = {Source: Taza (https://taza.ae), dubai-open-property-data, CC BY 4.0}
 }
 ```
