@@ -153,15 +153,15 @@ If a link has moved, a column has changed or a point here is wrong, [open an iss
 
 ## More open data from Taza
 
-- [Dubai property codes](https://github.com/taza-ae/dubai-property-codes): the code lists of the Dubai Land Department
-  files in English and Arabic, with a schema for each file
+- [Dubai property codes](https://github.com/taza-ae/dubai-property-codes): the code lists of the Dubai Land
+  Department files in English and Arabic, with a schema for each file
 - [Dubai open data catalogue](https://github.com/taza-ae/dubai-open-data-catalog): the datasets of the Dubai Data
   portal: who publishes them, what is in them, where they moved
-- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English and
-  Arabic, sent to one id
-- [Dubai net rental yields](https://github.com/taza-ae/dubai-net-rental-yields): rental yield of apartments by area,
-  before and after the building service charge
-- [All open data and tools from Taza](https://github.com/taza-ae)
+- [Dubai's official price and rent indices](https://github.com/taza-ae/dubai-official-indices): the published home
+  price and rent indices in one tidy table
+- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English
+  and Arabic, sent to one id
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [how we count](https://taza.ae/research/) ·
 [the sources of the map](https://taza.ae/data-sources/).
