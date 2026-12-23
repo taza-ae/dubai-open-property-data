@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0
+## 1.0.0 (17 December 2026)
 
 First numbered release of the guide.
 
