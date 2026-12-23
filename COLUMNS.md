@@ -48,7 +48,7 @@ Most text columns come in pairs, `_en` and `_ar`, for English and Arabic; only t
 | `project_number`, `project_name_en` | The developer's project number and name |
 | `area_name_en` | Community, as named by Dubai Municipality |
 | `actual_area` | Size of the property; the catalogue does not name the unit |
-| `tenant_type_en` | Tenant type (`tenant_type_id`: 1 person, 2 company or authority) |
+| `tenant_type_en` | Tenant type. The catalogue gives `tenant_type_id` as 1 person, 2 company or authority; the files hold 0 (Person) and 1 (Authority), and many rows are empty: see [`tenant_type.csv`](https://github.com/taza-ae/dubai-property-codes/blob/main/codes/tenant_type.csv) in dubai-property-codes |
 | `nearest_landmark_en`, `nearest_metro_en`, `nearest_mall_en` | Nearest landmark, metro station and mall |
 
 There is no building-name column in this file.
