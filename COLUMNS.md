@@ -2,7 +2,8 @@
 
 The meanings below are the publisher's, taken from the data catalogue of the [Dubai Data portal](https://data.dubai/) as
 published on 24 November 2026 and put in plain words. Only the columns most work needs are listed; each file has more.
-Most text columns come in pairs, `_en` and `_ar`, for English and Arabic; only the English one is listed.
+Most text columns come in pairs, `_en` and `_ar`, for English and Arabic; only the English one is listed. The number of
+columns in each heading is the catalogue's; the downloaded file has one more, `load_timestamp`.
 
 ## `transactions` (Real Estate Transactions), 46 columns
 
