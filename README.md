@@ -162,10 +162,10 @@ If a link has moved, a column has changed or a point here is wrong, [open an iss
   Department files in English and Arabic, with a schema for each file
 - [Dubai open data catalogue](https://github.com/taza-ae/dubai-open-data-catalog): the datasets of the Dubai Data
   portal: who publishes them, what is in them, where they moved
-- [Dubai's official price and rent indices](https://github.com/taza-ae/dubai-official-indices): the published home
-  price and rent indices in one tidy table
-- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English
-  and Arabic, sent to one id
+- [Awesome Dubai open data](https://github.com/taza-ae/awesome-dubai-open-data): a hand-checked list of official
+  and open data sources about Dubai and the UAE
+- [Dubai SQL Explorer](https://github.com/taza-ae/dubai-sql-explorer): SQL in the browser over the open tables of
+  this library, with ready questions to start from
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-property-data&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [how we count](https://taza.ae/research/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-property-data&utm_content=readme) ·
