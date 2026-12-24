@@ -20,6 +20,8 @@ It holds **no data**: for the records, go to the publisher.
 Checked against the publisher's pages on **12 December 2026**. Portals change; if something here is out of date, please
 [tell us](#corrections).
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="img/registers-dark.svg"><img src="img/registers.svg" alt="Bar chart: rows in Dubai's open property registers. Rent contracts 10.8 million, units 2.41 million, transactions 1.83 million, land registry 267 thousand, buildings 260 thousand, service charges 169 thousand, valuations 92 thousand, projects 3,505." width="640"></picture></p>
+
 **Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25319141)
 
 ## Where the data is
