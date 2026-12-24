@@ -74,9 +74,9 @@ you can copy.
 
 ## Twelve things to watch for
 
-Each point names where it comes from: the portal's data catalogue (the publisher's description of every column), or the
-[method of our yields study](https://github.com/taza-ae/dubai-net-rental-yields/blob/main/METHOD.md), where the rule is
-written out.
+Each point names where it comes from: the portal's data catalogue (the publisher's description of every column), or
+our own work with the files. How we count yields from them is described in general terms in the
+[method of our yields study](https://github.com/taza-ae/dubai-net-rental-yields/blob/main/METHOD.md).
 
 1. **Not every transaction is a sale.** `trans_group_en` is Sales, Mortgages or Gifts. Mortgages and gifts carry an amount too, and it is not a price. *(catalogue)*
 2. **Areas are in square metres, service charges are per square foot.** `procedure_area` in transactions is in sq m; `service_cost` in the service-charge register is per sq ft. 1 sq m = 10.7639 sq ft. *(catalogue)*
@@ -84,12 +84,12 @@ written out.
 4. **Trust the column name, not its description.** In the catalogue some `_ar` and `_en` descriptions are swapped (for example `trans_group_en` is described as "in arabic"). The names are right. *(catalogue)*
 5. **`area_name_en` is the community as named by Dubai Municipality**, which is often not the name the market uses. *(catalogue)*
 6. **`building_name_en` is the name given by the developer** and, in the catalogue's words, not necessarily the common name. *(catalogue)*
-7. **Rent contracts have no building-name column.** They carry the project number and name, the community and the nearest landmarks. Tying a contract to a building is the hard part of any rent figure. *(catalogue; method, section 3)*
+7. **Rent contracts have no building-name column.** They carry the project number and name, the community and the nearest landmarks. Tying a contract to a building is the hard part of any rent figure. *(catalogue; our check of the files)*
 8. **One contract can cover several properties.** `no_of_prop` is the number of properties in the contract and `line_number` the row's place among them. `contract_amount` is for the contract's own term; `annual_amount` is the yearly figure. *(catalogue)*
-9. **"Off-plan" is a registration type, not the state of the building today.** A developer's last sales after handover can still carry it. *(catalogue; method, section 3)*
-10. **A service charge is many rows.** Sum the Residential lines of the latest budget year and subtract the line "Income"; unit air-conditioning lines are billed by use and are better kept apart; parking, meter installation and storage units are lump sums, not per sq ft. *(method, section 3)*
-11. **The service-charge register has no project number of its own.** Part of its entries carry a project id that leads to one through the `projects` file; the rest can be tied to a building only by name and community. The register covers jointly owned buildings; villas and townhouses are not in it. *(our check of the files; method, sections 3 and 4)*
-12. **The latest weeks are always thin.** Deals reach the register with a delay. A sale is dated by `instance_date`, a contract by `contract_start_date`. *(method, section 2)*
+9. **"Off-plan" is a registration type, not the state of the building today.** A developer's last sales after handover can still carry it. *(catalogue; our check of the files)*
+10. **A service charge is many rows.** One building's budget is split by year, by use and by kind of cost, and not every line is per sq ft: read what a line is before you add it up. *(our check of the files)*
+11. **The service-charge register has no project number of its own.** It does not line up row by row with the sales or rent files. The register covers jointly owned buildings; villas and townhouses are not in it. *(our check of the files)*
+12. **The latest weeks are always thin.** Deals reach the register with a delay. A sale is dated by `instance_date`, a contract by `contract_start_date`. *(our check of the files)*
 
 How Taza counts from these files, with the main rules and thresholds, is on [How we count](https://taza.ae/research/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-property-data&utm_content=readme).
 
