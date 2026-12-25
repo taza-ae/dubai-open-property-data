@@ -11,8 +11,7 @@ registered through Ejari, the service charges approved for jointly owned buildin
 and units. This guide says where those files are, what a row in each one is, what the main columns mean and what to
 watch for before counting anything.
 
-[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-property-data&utm_content=readme) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
-about the city. This guide is built from the publisher's own documentation and from the method of our published study.
+[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-property-data&utm_content=readme): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best. This guide is built from the publisher's own documentation and from the method of our published study.
 It holds **no data**: for the records, go to the publisher.
 
 **Contents:** [Where the data is](#where-the-data-is) · [The registers](#the-registers) · [The licence in plain words](#the-licence-in-plain-words) · [Twelve things to watch for](#twelve-things-to-watch-for) · [Columns](COLUMNS.md) · [How to licence what you publish](LICENSING-DLD-DATA.md)
@@ -157,6 +156,12 @@ As BibTeX:
 ## Corrections
 
 If a link has moved, a column has changed or a point here is wrong, [open an issue](https://github.com/taza-ae/dubai-open-property-data/issues) or write to info@taza.ae.
+
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-property-data&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-property-data&utm_content=about)**
 
 ## More open data from Taza
 
