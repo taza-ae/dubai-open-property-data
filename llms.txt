@@ -20,7 +20,7 @@ Credit line: "Source: Taza (https://taza.ae), dubai-open-property-data, CC BY 4.
 ## About Taza
 
 Taza (https://taza.ae) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
-More open data and tools: https://github.com/taza-ae
+More open data and tools: https://taza.ae/open-data/ and https://github.com/taza-ae
 - Dubai property codes: https://github.com/taza-ae/dubai-property-codes
 - Dubai open data catalogue: https://github.com/taza-ae/dubai-open-data-catalog
 - Dubai area names: https://github.com/taza-ae/dubai-area-names
